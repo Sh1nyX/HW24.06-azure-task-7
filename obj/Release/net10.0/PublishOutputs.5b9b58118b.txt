@@ -1,0 +1,13 @@
+D:\Azure\HW24.06-azure-task-7\publish\Task7Aws.exe
+D:\Azure\HW24.06-azure-task-7\publish\appsettings.Development.json
+D:\Azure\HW24.06-azure-task-7\publish\appsettings.json
+D:\Azure\HW24.06-azure-task-7\publish\Task7Aws.dll
+D:\Azure\HW24.06-azure-task-7\publish\Task7Aws.deps.json
+D:\Azure\HW24.06-azure-task-7\publish\Task7Aws.runtimeconfig.json
+D:\Azure\HW24.06-azure-task-7\publish\Task7Aws.pdb
+D:\Azure\HW24.06-azure-task-7\publish\AWSSDK.Core.dll
+D:\Azure\HW24.06-azure-task-7\publish\AWSSDK.Extensions.CborProtocol.dll
+D:\Azure\HW24.06-azure-task-7\publish\AWSSDK.Extensions.Numerics.dll
+D:\Azure\HW24.06-azure-task-7\publish\AWSSDK.Translate.dll
+D:\Azure\HW24.06-azure-task-7\publish\System.Formats.Cbor.dll
+D:\Azure\HW24.06-azure-task-7\publish\System.IO.Hashing.dll
